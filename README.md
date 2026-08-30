@@ -28,7 +28,7 @@ gmdrec uses an API provided by the beefweb plugin to remotely control a music pl
 
 The circuit comprises a USB-I2C bridge and a I2C digital potentiometer as well as a few passive components. 
 
-The schematics and PCB files are provided in the hardware directory. You can get a preassembled one from me directly.
+The schematics and PCB files are provided in the hardware directory. You can get a preassembled one from me directly. For a breadboard build, refer to the [wiki](https://github.com/fijam/gmdrec/wiki/Build-your-own-on-a-breadboard) (rev3).
 
 ### Software
 
